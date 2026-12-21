@@ -1,6 +1,7 @@
 ३)	Root/Designated port Election
 ```
-हामिलाई थाहा छ, Root/Designated port Election हुदाँ पहिला path cost हेर्छ, यो बराबर भयो भने bridge-id  हेर्छ । bridge-id  पनि बराबर भएको खण्डमा switch ले port value हेरेर election गर्छ । Ethernet प्रविधिमा path cost यसप्रकार छः
+हामिलाई थाहा छ, Root/Designated port Election हुदाँ पहिला path cost हेर्छ, यो बराबर भयो भने bridge-id  हेर्छ । bridge-id  पनि 
+बराबर भएको खण्डमा switch ले port value हेरेर election गर्छ । Ethernet प्रविधिमा path cost यसप्रकार छः
 Interface			Path Cost
 Ethernet			    100
 FastEthernet			19
@@ -8,7 +9,8 @@ GBEthernet 		  	4
 
 Topology मा मैले सबै तार FastEthernet भएकोले path cost 19
 
-पहिला Root switch (sw2) को port सधै Designated Port हुन्छ । यो सधै Forwarding state मा बसेर BPDU पठाउने र traffic receive गर्ने काम गर्छ । 
+पहिला Root switch (sw2) को port सधै Designated Port हुन्छ । यो सधै Forwarding state मा बसेर BPDU पठाउने र traffic receive 
+गर्ने काम गर्छ । 
 ```
 Sw1:
 ```
@@ -20,7 +22,8 @@ Non-Root switch        Fa0/1
         Fig 2: Non-root switch (sw1)
 
 Sw1 को Fa0/1 → Root switch (Sw2) मा सिधै जोडिएको → Root Port (RP)
-Root Port भनेको Non-root switch को त्यो port हो जुन Root switch सम्म पुग्ने सबैभन्दा कम cost को path मा हुन्छ। प्रत्येक Non-root switch मा एउटा मात्र Root Port हुन्छ।
+Root Port भनेको Non-root switch को त्यो port हो जुन Root switch सम्म पुग्ने सबैभन्दा कम cost को path मा हुन्छ। प्रत्येक Non-root 
+switch मा एउटा मात्र Root Port हुन्छ।
 ```
 sw3:
 ```
