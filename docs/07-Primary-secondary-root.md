@@ -1,6 +1,8 @@
 ५) Root Switch बनाउने Primary/Secondary Config.
 ```
-Default मा Bridge-ID को आधारमा root switch election हुन्छ, तर production network मा हामीले manually root switch तोक्नु पर्छ नभए कुनै पनि switch root बन्न सक्छ। मैले यहाँ vlan config. गरेको छैन त्यसकारणले default vlan 1 को आधारमा lab गर्ने छु ।
+Default मा Bridge-ID को आधारमा root switch election हुन्छ, तर production network मा हामीले manually root switch 
+तोक्नु पर्छ नभए कुनै पनि switch root बन्न सक्छ। मैले यहाँ vlan config. गरेको छैन त्यसकारणले default vlan 1 को आधारमा lab 
+गर्ने छु ।
 
 Method 1 — Priority manually set गर्ने
 Sw2(config)# spanning-tree vlan 1 priority 28672
