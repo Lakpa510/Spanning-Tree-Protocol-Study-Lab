@@ -55,4 +55,4 @@ Learning by doing
 - STP topology change simulation
 
 ---
-*STP election logic लाई manually calculate गर्दै, diagram मा verify गर्दै सिकिएको lab।*
+
