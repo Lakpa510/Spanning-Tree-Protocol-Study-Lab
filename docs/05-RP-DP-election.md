@@ -5,7 +5,7 @@
 Interface			Path Cost
 Ethernet			    100
 FastEthernet			19
-GBEthernet 		  	4
+GBEthernet 		        4
 
 Topology मा मैले सबै तार FastEthernet भएकोले path cost 19
 
